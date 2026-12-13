@@ -647,6 +647,13 @@
 </div>
 
 <script>
+// Hide the sticky phone CTA while the demo form is on screen.
+(function () {
+  var bar = document.querySelector('.stickycta'), demo = document.getElementById('demo');
+  if (!bar || !demo || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (es) { bar.style.visibility = es[0].isIntersecting ? 'hidden' : ''; },
+    { threshold: 0.15 }).observe(demo);
+})();
 (function () {
   var form = document.getElementById('leadform');
   if (!form) return;

@@ -3,23 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FieldDose — Field dosing, done right</title>
+<title>FieldDose — Weight-based EMS dosing that works offline</title>
 <meta name="description" content="Weight-based drug dosing, code timing, and narcotics accountability for fire-rescue EMS. Works with zero signal. Your agency's protocols, updated the day medical direction approves them.">
+<link rel="canonical" href="https://www.fielddose.com/home">
 <link rel="icon" href="/favicon-32.png">
 <link rel="icon" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FieldDose">
-<meta property="og:title" content="FieldDose — Field dosing, done right">
+<meta property="og:title" content="FieldDose — Weight-based EMS dosing that works offline">
 <meta property="og:description" content="Weight-based drug dosing, code timing, and narcotics accountability for fire-rescue EMS. Works with zero signal. Your agency's protocols, updated the day medical direction approves them.">
 <meta property="og:url" content="https://www.fielddose.com/home">
-<meta property="og:image" content="https://fielddose.com/og-card.png">
+<meta property="og:image" content="https://www.fielddose.com/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FieldDose — Field dosing, done right">
+<meta name="twitter:title" content="FieldDose — Weight-based EMS dosing that works offline">
 <meta name="twitter:description" content="Weight-based dosing, code timing, and narcotics accountability for fire-rescue EMS — offline-first, no app store.">
-<meta name="twitter:image" content="https://fielddose.com/og-card.png">
+<meta name="twitter:image" content="https://www.fielddose.com/og-card.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -273,6 +274,74 @@
     border-radius: 999px; padding: 0 7px; margin-left: 5px; vertical-align: 1px;
   }
 
+  /* ===== Sales refinements ===== */
+  .hero-top a.launch.solid { background: var(--red-bright); border-color: var(--red-bright); }
+  .hero-top a.launch.solid:hover { background: #D62230; border-color: #D62230; }
+  .hero .eyebrow { color: var(--gold); display: block; margin-bottom: 14px; }
+  .proofline { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+  .proofline span {
+    font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.04em;
+    color: rgba(237,240,245,0.85); border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 999px; padding: 4px 11px;
+  }
+  .faq { margin-top: 30px; display: grid; gap: 10px; max-width: 780px; }
+  .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0 18px; }
+  .faq summary {
+    cursor: pointer; list-style: none; padding: 16px 26px 16px 0; position: relative;
+    font-weight: 600; font-size: 16px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; position: absolute; right: 0; top: 13px; font-size: 22px; color: var(--red); font-weight: 400; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { color: var(--dim); font-size: 15px; padding: 0 0 16px; max-width: 66ch; }
+
+  .demo { background: var(--navy); color: #EDF0F5; padding: 68px 0; border-top: 4px solid var(--red); }
+  .demo h2 { color: #fff; margin-top: 8px; }
+  .demo .eyebrow { color: var(--gold); }
+  .demo-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: start; }
+  .demo .lede { color: rgba(237,240,245,0.85); }
+  .next { margin-top: 24px; display: grid; gap: 12px; }
+  .next div { display: flex; gap: 12px; align-items: baseline; font-size: 15px; color: rgba(237,240,245,0.85); }
+  .next b { color: #fff; font-weight: 600; }
+  .next .n { font-family: var(--mono); font-weight: 700; font-size: 13px; color: var(--navy); background: var(--gold); border-radius: 6px; padding: 2px 8px; flex-shrink: 0; }
+  .demo .alt-cta { margin-top: 26px; font-size: 14.5px; color: rgba(237,240,245,0.75); }
+  .demo .alt-cta a { color: #fff; font-weight: 600; }
+  .leadform { background: var(--surface); color: var(--ink); border-radius: 14px; padding: 26px 24px; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+  .leadform h3 { font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 20px; letter-spacing: 0.02em; text-transform: uppercase; margin-bottom: 4px; }
+  .leadform .hint { font-size: 13.5px; color: var(--dim); margin-bottom: 16px; }
+  .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { display: grid; gap: 5px; margin-bottom: 12px; }
+  .field label { font-size: 13px; font-weight: 600; }
+  .field label i { font-style: normal; font-weight: 400; color: var(--dim); }
+  .field input, .field select, .field textarea {
+    font: inherit; font-size: 16px; color: var(--ink); background: #fff;
+    border: 1.5px solid var(--line); border-radius: 8px; padding: 11px 12px; width: 100%;
+  }
+  .field textarea { min-height: 76px; resize: vertical; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--gold); outline-offset: 1px; border-color: var(--navy); }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .leadform button { width: 100%; margin-top: 4px; font-size: 16px; }
+  .leadform button[disabled] { opacity: 0.6; cursor: default; }
+  .leadform .fine { margin-top: 10px; font-size: 12px; color: var(--dim); }
+  .formmsg { margin-top: 12px; font-size: 14.5px; border-radius: 8px; padding: 12px 14px; display: none; }
+  .formmsg.ok { display: block; background: rgba(47,168,79,0.12); border: 1px solid rgba(47,168,79,0.45); color: #1d5f2e; }
+  .formmsg.err { display: block; background: var(--chip); border: 1px solid #E5A9B0; color: #7a0f18; }
+  .formmsg a { color: inherit; font-weight: 600; }
+
+  .stickycta { display: none; }
+  @media (max-width: 840px) {
+    .demo-grid { grid-template-columns: 1fr; gap: 34px; }
+    .frow { grid-template-columns: 1fr; gap: 0; }
+    .stickycta {
+      display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+      background: rgba(20,33,58,0.97); border-top: 1px solid rgba(255,255,255,0.15);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+    }
+    .stickycta .btn { flex: 1; text-align: center; padding: 12px 10px; font-size: 14px; }
+    body { padding-bottom: 68px; }
+    .hero-top a.launch { display: none; }
+  }
+
   a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
   @media (max-width: 840px) {
@@ -298,23 +367,23 @@
         <a href="#product">Product</a>
         <a href="#onscene">On scene</a>
         <a href="#packs">Agency packs</a>
-        <a href="#support">Support</a>
-        <a href="/training">Training · Beta</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://www.fielddose.com">Open the tool</a>
       </nav>
-      <a class="launch" href="https://www.fielddose.com">Agency Login →</a>
+      <a class="launch solid" href="#demo">Request a demo</a>
     </div>
     <div class="hero-grid">
       <div>
+        <span class="eyebrow">For fire-rescue &amp; EMS agencies</span>
         <h1>The right dose.<br>The right volume.<br><span class="r">Zero signal required.</span></h1>
-        <p class="sub">FieldDose is a weight-based drug dosing and code-management
-        tool built by working fire-rescue crews — protocols, volumes to draw,
-        dilution steps, and narcotics accountability, on the phone already in
-        your pocket. It installs from a link and works in a dead zone forever after.</p>
+        <p class="sub">FieldDose puts your agency's protocols on every crew phone:
+        weight-based doses, the volume to draw, code timing, and narcotics
+        accountability. It installs from a link and keeps working in a dead zone.</p>
         <div class="ctas">
-          <a class="btn primary" href="mailto:sean@ppssfl.com?subject=FieldDose%20agency%20access">Request agency access</a>
-          <a class="btn ghost" href="https://www.fielddose.com">Open FieldDose</a>
+          <a class="btn primary" href="#demo">Request a demo</a>
+          <a class="btn ghost" href="https://www.fielddose.com">Try it now — no signup</a>
         </div>
-        <div class="fineline">PWA · no app store · installs to the home screen · offline after first visit</div>
+        <div class="proofline"><span>Works offline</span><span>No app store</span><span>iPhone &amp; Android</span><span>Built by a working medic</span></div>
       </div>
       <div class="mock" aria-hidden="true">
         <div class="mock-bar"><span>FieldDose</span><span>OFFLINE · CACHED</span></div>
@@ -325,14 +394,14 @@
           <div class="conc">0.1 mg/mL</div><div class="vol">5–10 mL</div><div class="rt">IV/IO</div>
         </div>
         <div class="mock-row">
-          <div><div class="nm">Ketamine — Sedation</div><div class="ind">Procedural sedation</div></div>
-          <div class="conc">50 mg/mL</div><div class="vol">1.4 mL</div><div class="rt">IV/IO IM/IN</div>
+          <div><div class="nm">Lorazepam (Ativan)</div><div class="ind">Seizure / status epilepticus</div></div>
+          <div class="conc">2 mg/mL</div><div class="vol">2 mL</div><div class="rt">IV/IO IM</div>
         </div>
         <div class="mock-row">
           <div><div class="nm">Fentanyl (Sublimaze)</div><div class="ind">Pain management</div></div>
           <div class="conc">50 mcg/mL</div><div class="vol">1.4 mL</div><div class="rt">IV/IO IM/IN</div>
         </div>
-        <div class="mock-note">Draw 0.7 mL of 100 mg/mL + 0.7 mL NS → push 1.4 mL (50 mg/mL)</div>
+        <div class="mock-note">Draw 1 mL of 2 mg/mL + 1 mL NS → push 2 mL (1 mg/mL)</div>
       </div>
     </div>
   </div>
@@ -340,7 +409,7 @@
 
 <section id="product">
   <div class="wrap">
-    <span class="eyebrow">Why crews trust it</span>
+    <span class="eyebrow">Why it works in the field</span>
     <h2>Built for the truck, not the office</h2>
     <p class="lede">Every design decision starts from the same place: a medic, a patient,
     a moving vehicle, and no bars of signal.</p>
@@ -399,7 +468,7 @@
       <div class="step"><span class="n">3</span><div><b>Log as you go.</b> <span>Every drug, shock, rhythm, and ROSC lands on a timestamped worksheet. Narcotics get photo evidence and witnessed waste.</span></div></div>
       <div class="step"><span class="n">4</span><div><b>Write the PCR from data, not memory.</b> <span>The worksheet — with real clock times — shares to email in one tap, then expires off the device on schedule.</span></div></div>
     </div>
-    <div class="flowline">Draw <b>0.7 mL</b> of 100 mg/mL &nbsp;+&nbsp; <b>0.7 mL</b> NS &nbsp;→&nbsp; push <b>1.4 mL</b> (50 mg/mL) &nbsp;·&nbsp; logged 14:32:05 · witness JD</div>
+    <div class="flowline">Draw <b>1 mL</b> of 2 mg/mL &nbsp;+&nbsp; <b>1 mL</b> NS &nbsp;→&nbsp; push <b>2 mL</b> (1 mg/mL) &nbsp;·&nbsp; logged 14:32:05 · witness JD</div>
   </div>
 </section>
 
@@ -411,15 +480,15 @@
       <div class="feature-list">
         <div class="feature"><span class="tick">✓</span><div><b>Your energy ladders, your drug box.</b> <span>Each agency runs its own protocol pack over the regional baseline — defib sequences, drug specifics, medical-direction contacts.</span></div></div>
         <div class="feature"><span class="tick">✓</span><div><b>One join code enrolls a device.</b> <span>Crews enter it once at orientation. The pack caches on the phone and follows published updates automatically.</span></div></div>
-        <div class="feature"><span class="tick">✓</span><div><b>Signed off, versioned, auditable.</b> <span>Every pack and every baseline change carries medical-director review, with a versioned change trail and an 897-dose regression suite guarding the math.</span></div></div>
+        <div class="feature"><span class="tick">✓</span><div><b>Released on your medical director's approval.</b> <span>Your pack goes live only after your agency's medical direction signs off. Every change is versioned, and an 859-dose regression suite re-checks the math before an update ships.</span></div></div>
         <div class="feature"><span class="tick">✓</span><div><b>Your device settings, honored.</b> <span>Where an agency follows manufacturer-recommended energies — Zoll's escalating cardioversion ladder, say — its pack displays exactly that, while the regional baseline shows the book.</span></div></div>
       </div>
       <div class="quotebox">
         <span class="eyebrow">Clinical governance</span>
         <p>FieldDose is built on the SWFL Regional Common Treatment Guidelines
-        (Revised 8/2026) and operates as a training and reference tool under agency
-        medical direction. Dosing changes ship only after physician sign-off, through
-        a review process that produces a documented decision trail.</p>
+        (Revised 8/2026) and operates as a training and reference tool under your
+        agency's medical direction. Dosing changes are logged in a documented review
+        trail and checked against an automated regression suite before they ship.</p>
         <p>Patient worksheets never leave the medic's device: the ten most recent
         are kept, everything expires in seven days, and nothing is transmitted or
         stored server-side.</p>
@@ -431,7 +500,7 @@
 <section class="alt" id="support">
   <div class="wrap">
     <span class="eyebrow">We've got your back</span>
-    <h2>Support, resources &amp; learning</h2>
+    <h2>Support, rollout &amp; training</h2>
     <div class="pillars">
       <div class="pillar">
         <span class="big">SUPPORT</span>
@@ -446,28 +515,90 @@
         <p>Practice protocol questions, medication setup drills, and eight scripted adult scenarios across four topics. Training only; clinical review pending.</p><p><a href="/training">Explore training beta →</a></p>
       </div>
       <div class="pillar">
-        <span class="big">RESOURCES</span>
-        <h3>The paper trail, in one place</h3>
-        <p>The regional guideline baseline (Revised 8/2026), your agency pack's
-        versioned change trail, and the medical-direction decisions behind every
-        dosing update. <span class="soon">Public change log coming soon</span></p>
+        <span class="big">ROLLOUT</span>
+        <h3>Live in one shift change</h3>
+        <p>We build your pack from your protocols. Crews scan a QR code, enter
+        the agency join code once, and add FieldDose to the home screen. No app
+        store, no MDM project.</p>
       </div>
     </div>
   </div>
 </section>
 
-<div class="cta-band">
+<section id="faq">
   <div class="wrap">
-    <h2>Put it on your crews' phones this week</h2>
-    <p>Deployment is a QR code and an agency join code — no app store, no MDM
-    project, no procurement cycle for a pilot. Ask us for a demo and a pack
-    built from your protocols.</p>
-    <div class="ctas">
-      <a class="btn primary" href="mailto:sean@ppssfl.com?subject=FieldDose%20demo%20request">Request a demo</a>
-      <a class="btn ghost" href="https://www.fielddose.com">Try the regional baseline</a>
+    <span class="eyebrow">Questions chiefs and medical directors ask</span>
+    <h2>Before you put it on a truck</h2>
+    <div class="faq">
+      <details><summary>Does it really work with no signal?</summary>
+        <p>Yes. After one online visit the whole tool is stored on the phone: every dose, protocol and reference card. Put the phone in airplane mode and it keeps working.</p></details>
+      <details><summary>Do crews need an app store, an account or MDM?</summary>
+        <p>No. FieldDose installs from a link to the home screen on iPhone and Android. Dosing needs no account and no login. Crews enter your agency join code once.</p></details>
+      <details><summary>Does it replace our protocols or medical control?</summary>
+        <p>No. It is a training and reference tool that displays your protocols. Crews still confirm drug, dose and delivery against protocol, cross-check with a partner, and call medical control when your protocols say to.</p></details>
+      <details><summary>How do protocol changes reach the crews?</summary>
+        <p>We publish the updated pack and every enrolled phone picks it up the next time it is online, with a notice that protocols were updated. There is no app-store review in between.</p></details>
+      <details><summary>What happens to patient information?</summary>
+        <p>Treatment worksheets stay on the medic's phone. The ten most recent are kept, they delete themselves after seven days, and nothing is stored on our servers.</p></details>
+      <details><summary>Can we try it before we commit?</summary>
+        <p>Yes. The regional baseline is open right now with no signup: <a href="https://www.fielddose.com">open FieldDose</a>. To see it running your own protocols, request a demo below.</p></details>
     </div>
   </div>
-</div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="wrap">
+    <div class="demo-grid">
+      <div>
+        <span class="eyebrow">Request a demo</span>
+        <h2>See it running your protocols</h2>
+        <p class="lede">Tell us about your agency and we'll set up a short walkthrough,
+        then build a pilot pack from your protocols.</p>
+        <div class="next">
+          <div><span class="n">1</span><span><b>You send the form.</b> A working medic replies, not a sales queue.</span></div>
+          <div><span class="n">2</span><span><b>20-minute walkthrough.</b> We run a code and a narcotics transfer on a phone in airplane mode.</span></div>
+          <div><span class="n">3</span><span><b>Pilot pack.</b> Your energy ladder, drug box and contacts, released when your medical director approves.</span></div>
+        </div>
+        <p class="alt-cta">Rather look first? <a href="https://www.fielddose.com">Open the regional baseline</a> — no signup.</p>
+      </div>
+      <form class="leadform" id="leadform" novalidate>
+        <h3>Request a demo</h3>
+        <p class="hint">Takes about a minute.</p>
+        <div class="frow">
+          <div class="field"><label for="lf-name">Your name</label><input id="lf-name" name="name" autocomplete="name" required maxlength="120"></div>
+          <div class="field"><label for="lf-role">Role</label>
+            <select id="lf-role" name="role">
+              <option value="">Select…</option>
+              <option>Fire chief / command staff</option>
+              <option>EMS chief / EMS officer</option>
+              <option>Training officer</option>
+              <option>Medical director</option>
+              <option>Paramedic / EMT</option>
+              <option>Other</option>
+            </select></div>
+        </div>
+        <div class="field"><label for="lf-agency">Agency</label><input id="lf-agency" name="agency" autocomplete="organization" required maxlength="160"></div>
+        <div class="frow">
+          <div class="field"><label for="lf-email">Work email</label><input id="lf-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="200"></div>
+          <div class="field"><label for="lf-phone">Phone <i>(optional)</i></label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"></div>
+        </div>
+        <div class="field"><label for="lf-size">Field personnel</label>
+          <select id="lf-size" name="crew_size">
+            <option value="">Select…</option>
+            <option>Under 25</option>
+            <option>25–100</option>
+            <option>100–300</option>
+            <option>Over 300</option>
+          </select></div>
+        <div class="field"><label for="lf-msg">Anything we should know? <i>(optional)</i></label><textarea id="lf-msg" name="message" maxlength="2000"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="lf-web">Website</label><input id="lf-web" name="website" tabindex="-1" autocomplete="off"></div>
+        <button class="btn primary" type="submit">Request my demo</button>
+        <div class="formmsg" id="formmsg" role="status" aria-live="polite"></div>
+        <p class="fine">We use this only to reply about FieldDose. No patient information, please.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
@@ -488,21 +619,19 @@
       </div>
       <div class="foot-col">
         <div class="ft">Resources</div>
-        <a href="#support">Support &amp; resources</a>
-        <a href="/training">Learning Center · Training Beta</a>
-        <span class="dead">Change log <i>soon</i></span>
+        <a href="#support">Support &amp; rollout</a>
+        <a href="#faq">FAQ</a>
+        <a href="/training">Training · Beta</a>
       </div>
       <div class="foot-col">
         <div class="ft">Support</div>
         <a href="mailto:sean@ppssfl.com?subject=FieldDose%20support">Email support</a>
-        <a href="mailto:sean@ppssfl.com?subject=FieldDose%20demo%20request">Request a demo</a>
-        <a href="mailto:sean@ppssfl.com?subject=FieldDose%20agency%20access">Agency access</a>
+        <a href="#demo">Request a demo</a>
       </div>
       <div class="foot-col">
         <div class="ft">Access</div>
-        <a href="https://www.fielddose.com">Agency Login</a>
-        <a href="https://www.fielddose.com">Regional baseline</a>
-        <span class="dead">User accounts <i>soon</i></span>
+        <a href="https://www.fielddose.com">Open the tool</a>
+        <a href="#demo">Get an agency pack</a>
       </div>
     </div>
     <div class="cols">
@@ -511,6 +640,57 @@
     </div>
   </div>
 </footer>
+
+<div class="stickycta">
+  <a class="btn primary" href="#demo">Request a demo</a>
+  <a class="btn ghost" href="https://www.fielddose.com">Try it now</a>
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('leadform');
+  if (!form) return;
+  var msg = document.getElementById('formmsg');
+  var btn = form.querySelector('button[type=submit]');
+  var loadedAt = Date.now();
+  var utm = {};
+  try {
+    new URLSearchParams(location.search).forEach(function (v, k) {
+      if (/^utm_(source|medium|campaign|content|term)$/.test(k)) utm[k] = String(v).slice(0, 120);
+    });
+  } catch (e) {}
+
+  function show(kind, html) { msg.className = 'formmsg ' + kind; msg.innerHTML = html; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = {};
+    Array.prototype.forEach.call(form.elements, function (el) { if (el.name) d[el.name] = (el.value || '').trim(); });
+    if (!d.name || !d.agency || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) {
+      show('err', 'Please add your name, agency and a valid email.');
+      return;
+    }
+    d.utm = utm;
+    d.elapsed_ms = Date.now() - loadedAt;
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { if (!r.ok) throw new Error('bad status'); return r.json(); })
+      .then(function () {
+        form.reset();
+        btn.textContent = 'Sent';
+        show('ok', 'Got it. Thanks, ' + esc(d.name.split(' ')[0]) + '. We\'ll reply to ' + esc(d.email) + '.');
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = 'Request my demo';
+        var body = 'Name: ' + d.name + '\nAgency: ' + d.agency + '\nRole: ' + (d.role || '') +
+          '\nPhone: ' + (d.phone || '') + '\nField personnel: ' + (d.crew_size || '') + '\n\n' + (d.message || '');
+        var href = 'mailto:sean@ppssfl.com?subject=' + encodeURIComponent('FieldDose demo request') + '&body=' + encodeURIComponent(body);
+        show('err', 'That didn\'t send. <a href="' + href + '">Email your request instead</a> and it will come through with your details filled in.');
+      });
+  });
+})();
+</script>
 
 </body>
 </html>

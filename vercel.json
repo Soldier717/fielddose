@@ -2,6 +2,17 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "fielddose.com"
+        }
+      ],
+      "destination": "https://www.fielddose.com/home",
+      "permanent": false
+    },
+    {
       "source": "/:path+",
       "has": [
         {
@@ -15,22 +26,16 @@
   ],
   "rewrites": [
     {
+      "source": "/home",
+      "destination": "/landing.html"
+    },
+    {
       "source": "/training",
       "destination": "/public/training/index.html"
     },
     {
       "source": "/training/",
       "destination": "/public/training/index.html"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "fielddose.com"
-        }
-      ],
-      "destination": "/public/landing.html"
     },
     {
       "source": "/",
